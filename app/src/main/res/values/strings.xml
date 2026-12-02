@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Celebrate</string>
+    <string name="celebration_hero_desc">Festive golden star trophy illustration</string>
+    <string name="ready_badge">READY TO CELEBRATE</string>
+    <string name="ready_title">Make Today Count</string>
+    <string name="ready_subtitle">Tap the button below whenever you accomplish something great — big or small.</string>
+    <string name="cta_celebrate">Tap for Congratulations</string>
+    <string name="cta_celebrate_again">Celebrate Again!</string>
+    <string name="congrats_badge">ACHIEVEMENT UNLOCKED</string>
+    <string name="congrats_headline">Congratulations!</string>
+    <string name="congrats_message_1">You did it! Take a moment to soak in this awesome win.</string>
+    <string name="congrats_message_2">Bravo! Every step forward deserves a standing ovation.</string>
+    <string name="congrats_message_3">Incredible work! Keep that unstoppable momentum going.</string>
+    <string name="congrats_message_4">Hats off to you! Your hard work just paid off brilliantly.</string>
+    <string name="celebration_count_label">Celebrations today: %1$d</string>
+    <string name="reset_button">Start Fresh</string>
+    <string name="ci_badge_label">Built with GitHub Actions</string>
+</resources>

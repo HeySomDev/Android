@@ -1,0 +1,6 @@
+{
+  "name": "Celebrate",
+  "description": "A cheerful single-page Android app that bursts with confetti and congratulates you at the tap of a button, built with Jetpack Compose and GitHub Actions CI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
